@@ -1,0 +1,45 @@
+h1{
+    margin:10px;
+    padding:2px;
+    border:1px solid black;
+    color:blue;
+}
+p{
+    color:Green;
+}
+/* element selector
+h1{ color:red;} (applied for all h1 tags)*/
+/* class selector */
+.heading1{
+    color:pink;
+}
+/* attribute selector */
+
+input[type="text"] {
+    color:orange;
+}
+/*  decendent selector */
+div p{
+    color:purple;
+}
+/* child selector */
+div > p {
+    color:blue;
+}
+/* pseudo level selector
+  (hover)*/
+  a:hover{
+    color:yellow;
+  }
+  a:active{
+    color:green;
+  }
+  a:visited{
+    color:purple;
+  }
+  /* nth-child selector 
+  ul:nth-child(2)
+  {color:red;*/
+  /* box model */
+  
+   
